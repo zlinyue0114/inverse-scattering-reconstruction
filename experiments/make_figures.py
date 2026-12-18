@@ -105,7 +105,7 @@ def fig_forward() -> None:
     ax.set_xlim(x[0], x[-1])
     # Two of the six curves end almost on top of each other, so identity goes in
     # a legend rather than in labels that would overlap.
-    leg = ax.legend(loc="center left", frameon=False, fontsize=8, labelcolor="linecolor")
+    leg = ax.legend(loc="upper left", frameon=False, fontsize=8, labelcolor="linecolor")
     leg.set_title("optical depth", prop={"size": 8})
     _tidy(ax)
     fig.tight_layout()
