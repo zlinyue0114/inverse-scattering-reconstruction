@@ -1,0 +1,201 @@
+{
+  "experiment": "E2 similarity degeneracy and its breakdown",
+  "g_values": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "effective_noise_per_pixel": 0.007445770784300522,
+  "families": [
+    {
+      "reduced_sigma_t": 0.8,
+      "reduced_albedo": 0.85,
+      "perturbation_factor": 1.3,
+      "perturbation_rms": 0.046191074532348685,
+      "members": [
+        {
+          "g": 0.0,
+          "sigma_t": 0.8,
+          "albedo": 0.85,
+          "reduced_sigma_t_true": 0.8,
+          "reduced_albedo_true": 0.85,
+          "sigma_t_fit": 0.8336865067185142,
+          "albedo_fit": 0.6462298895633498,
+          "sigma_t_relerr": 0.042108133398142567,
+          "albedo_abserr": -0.20377011043665016,
+          "profile_drift_rms": 0.0119803345463355,
+          "drift_over_noise": 1.6090120006912043,
+          "drift_over_perturbation": 0.2593647077412194
+        },
+        {
+          "g": 0.2,
+          "sigma_t": 0.9700000000000001,
+          "albedo": 0.8762886597938143,
+          "reduced_sigma_t_true": 0.8,
+          "reduced_albedo_true": 0.85,
+          "sigma_t_fit": 0.7959362081114817,
+          "albedo_fit": 0.98,
+          "sigma_t_relerr": -0.005079739860647914,
+          "albedo_abserr": 0.13,
+          "profile_drift_rms": 0.014252636396937897,
+          "drift_over_noise": 1.9141922051897857,
+          "drift_over_perturbation": 0.3085582342743822
+        },
+        {
+          "g": 0.4,
+          "sigma_t": 1.2533333333333334,
+          "albedo": 0.9042553191489362,
+          "reduced_sigma_t_true": 0.8,
+          "reduced_albedo_true": 0.8499999999999999,
+          "sigma_t_fit": 0.7981292816641844,
+          "albedo_fit": 0.98,
+          "sigma_t_relerr": -0.0023383979197695304,
+          "albedo_abserr": 0.13,
+          "profile_drift_rms": 0.02482457765074685,
+          "drift_over_noise": 3.3340507477197265,
+          "drift_over_perturbation": 0.5374323481771704
+        },
+        {
+          "g": 0.6,
+          "sigma_t": 1.8199999999999996,
+          "albedo": 0.934065934065934,
+          "reduced_sigma_t_true": 0.8,
+          "reduced_albedo_true": 0.8499999999999998,
+          "sigma_t_fit": 0.7704051287487065,
+          "albedo_fit": 0.98,
+          "sigma_t_relerr": -0.03699358906411698,
+          "albedo_abserr": 0.13,
+          "profile_drift_rms": 0.03271920674241786,
+          "drift_over_noise": 4.394334406775806,
+          "drift_over_perturbation": 0.7083447846510658
+        },
+        {
+          "g": 0.8,
+          "sigma_t": 3.52,
+          "albedo": 0.9659090909090908,
+          "reduced_sigma_t_true": 0.8,
+          "reduced_albedo_true": 0.8499999999999996,
+          "sigma_t_fit": 0.7552134794806048,
+          "albedo_fit": 0.98,
+          "sigma_t_relerr": -0.055983150649244084,
+          "albedo_abserr": 0.13,
+          "profile_drift_rms": 0.042776290724975984,
+          "drift_over_noise": 5.745045337034844,
+          "drift_over_perturbation": 0.926072648407838
+        }
+      ]
+    },
+    {
+      "reduced_sigma_t": 1.5,
+      "reduced_albedo": 0.7,
+      "perturbation_factor": 1.3,
+      "perturbation_rms": 0.02804245351781229,
+      "members": [
+        {
+          "g": 0.0,
+          "sigma_t": 1.5,
+          "albedo": 0.7,
+          "reduced_sigma_t_true": 1.5,
+          "reduced_albedo_true": 0.7,
+          "sigma_t_fit": 1.5749225280671237,
+          "albedo_fit": 0.8201637023866085,
+          "sigma_t_relerr": 0.049948352044749234,
+          "albedo_abserr": 0.12016370238660856,
+          "profile_drift_rms": 0.007405696354785684,
+          "drift_over_noise": 0.9946178265923341,
+          "drift_over_perturbation": 0.26408874494814294
+        },
+        {
+          "g": 0.2,
+          "sigma_t": 1.7625,
+          "albedo": 0.7446808510638296,
+          "reduced_sigma_t_true": 1.5,
+          "reduced_albedo_true": 0.6999999999999998,
+          "sigma_t_fit": 1.6291637115073294,
+          "albedo_fit": 0.8355159537288324,
+          "sigma_t_relerr": 0.0861091410048862,
+          "albedo_abserr": 0.1355159537288324,
+          "profile_drift_rms": 0.014802957146922958,
+          "drift_over_noise": 1.9881027197526862,
+          "drift_over_perturbation": 0.5278766758950056
+        },
+        {
+          "g": 0.4,
+          "sigma_t": 2.2,
+          "albedo": 0.7954545454545455,
+          "reduced_sigma_t_true": 1.5,
+          "reduced_albedo_true": 0.7000000000000001,
+          "sigma_t_fit": 1.613683913137524,
+          "albedo_fit": 0.8535240749727881,
+          "sigma_t_relerr": 0.07578927542501601,
+          "albedo_abserr": 0.1535240749727882,
+          "profile_drift_rms": 0.025078008623246866,
+          "drift_over_noise": 3.368087649988378,
+          "drift_over_perturbation": 0.8942872494133782
+        },
+        {
+          "g": 0.6,
+          "sigma_t": 3.0749999999999993,
+          "albedo": 0.8536585365853657,
+          "reduced_sigma_t_true": 1.5,
+          "reduced_albedo_true": 0.6999999999999998,
+          "sigma_t_fit": 1.6021358286382874,
+          "albedo_fit": 0.8614909715167415,
+          "sigma_t_relerr": 0.06809055242552486,
+          "albedo_abserr": 0.16149097151674152,
+          "profile_drift_rms": 0.035255115711235845,
+          "drift_over_noise": 4.734918214991467,
+          "drift_over_perturbation": 1.2572051047117594
+        },
+        {
+          "g": 0.8,
+          "sigma_t": 5.700000000000002,
+          "albedo": 0.9210526315789475,
+          "reduced_sigma_t_true": 1.5000000000000002,
+          "reduced_albedo_true": 0.7000000000000002,
+          "sigma_t_fit": 1.5919522844902767,
+          "albedo_fit": 0.870170762766463,
+          "sigma_t_relerr": 0.061301522993517876,
+          "albedo_abserr": 0.17017076276646304,
+          "profile_drift_rms": 0.04394184662604742,
+          "drift_over_noise": 5.901584657789791,
+          "drift_over_perturbation": 1.56697582107557
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "mitsuba_version": "3.9.1",
+    "variant": "llvm_ad_rgb",
+    "dictionary_setup": {
+      "thickness_mm": 1.0,
+      "half_width_mm": 3.0,
+      "width_px": 128,
+      "height_px": 8,
+      "spp": 1024,
+      "max_depth": 512,
+      "r_dark": 0.05,
+      "r_bright": 0.9
+    },
+    "measurement_setup": {
+      "thickness_mm": 1.0,
+      "half_width_mm": 3.0,
+      "width_px": 128,
+      "height_px": 8,
+      "spp": 256,
+      "max_depth": 512,
+      "r_dark": 0.05,
+      "r_bright": 0.9
+    },
+    "grid": {
+      "sigma_t_min": 0.2,
+      "sigma_t_max": 8.0,
+      "n_sigma_t": 24,
+      "albedo_min": 0.5,
+      "albedo_max": 0.98,
+      "n_albedo": 9
+    }
+  }
+}

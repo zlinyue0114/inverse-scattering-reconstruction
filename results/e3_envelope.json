@@ -1,0 +1,145 @@
+{
+  "experiment": "E3 operating envelope in optical depth",
+  "albedo": 0.85,
+  "repeats": 5,
+  "criterion": "rms relative error of reduced sigma_t <= 10 %",
+  "effective_noise_per_pixel": 0.007445770784300522,
+  "envelope": {
+    "tau_min": 0.25,
+    "tau_max": 1.3693063937629155,
+    "n_points": 6
+  },
+  "rows": [
+    {
+      "sigma_t_true": 0.25,
+      "optical_depth": 0.25,
+      "michelson_contrast": 0.7452291250756732,
+      "contrast_over_noise": 100.08757275297755,
+      "sigma_t_relerr_mean": -0.029923638596959477,
+      "sigma_t_relerr_rms": 0.06884921244605031,
+      "n_plausible_mean": 2.6
+    },
+    {
+      "sigma_t_true": 0.3512789566209115,
+      "optical_depth": 0.3512789566209115,
+      "michelson_contrast": 0.6880215188747743,
+      "contrast_over_noise": 92.40433781892321,
+      "sigma_t_relerr_mean": -0.018677640846140785,
+      "sigma_t_relerr_rms": 0.08698069248116713,
+      "n_plausible_mean": 2.4
+    },
+    {
+      "sigma_t_true": 0.493587621458705,
+      "optical_depth": 0.493587621458705,
+      "michelson_contrast": 0.6173775954924476,
+      "contrast_over_noise": 82.91654596649606,
+      "sigma_t_relerr_mean": 0.05011601143644047,
+      "sigma_t_relerr_rms": 0.05014080681462404,
+      "n_plausible_mean": 1.2
+    },
+    {
+      "sigma_t_true": 0.6935477786680454,
+      "optical_depth": 0.6935477786680454,
+      "michelson_contrast": 0.5237152171418415,
+      "contrast_over_noise": 70.33727364346214,
+      "sigma_t_relerr_mean": 0.0131855972230144,
+      "sigma_t_relerr_rms": 0.01840175916020881,
+      "n_plausible_mean": 2.2
+    },
+    {
+      "sigma_t_true": 0.9745149602290475,
+      "optical_depth": 0.9745149602290475,
+      "michelson_contrast": 0.42159999687636773,
+      "contrast_over_noise": 56.6227472064162,
+      "sigma_t_relerr_mean": 0.012997623556530825,
+      "sigma_t_relerr_rms": 0.01606672808120742,
+      "n_plausible_mean": 1.8
+    },
+    {
+      "sigma_t_true": 1.3693063937629155,
+      "optical_depth": 1.3693063937629155,
+      "michelson_contrast": 0.2949032595800455,
+      "contrast_over_noise": 39.60681413962565,
+      "sigma_t_relerr_mean": 0.011599977432092424,
+      "sigma_t_relerr_rms": 0.012510363115713893,
+      "n_plausible_mean": 1.4
+    },
+    {
+      "sigma_t_true": 1.9240340851815203,
+      "optical_depth": 1.9240340851815203,
+      "michelson_contrast": 0.18339900378699947,
+      "contrast_over_noise": 24.631298639181587,
+      "sigma_t_relerr_mean": 0.11423052421634874,
+      "sigma_t_relerr_rms": 0.12439027835948914,
+      "n_plausible_mean": 2.2
+    },
+    {
+      "sigma_t_true": 2.7034907437825386,
+      "optical_depth": 2.7034907437825386,
+      "michelson_contrast": 0.10379986280180623,
+      "contrast_over_noise": 13.940781392393816,
+      "sigma_t_relerr_mean": 0.0599233711968048,
+      "sigma_t_relerr_rms": 0.10516769103494597,
+      "n_plausible_mean": 3.0
+    },
+    {
+      "sigma_t_true": 3.7987176308408883,
+      "optical_depth": 3.7987176308408883,
+      "michelson_contrast": 0.06848917483806324,
+      "contrast_over_noise": 9.198399577713742,
+      "sigma_t_relerr_mean": -0.010818932996228603,
+      "sigma_t_relerr_rms": 0.1224925903478424,
+      "n_plausible_mean": 5.0
+    },
+    {
+      "sigma_t_true": 5.337638263436992,
+      "optical_depth": 5.337638263436992,
+      "michelson_contrast": 0.05693031096248382,
+      "contrast_over_noise": 7.645992955158103,
+      "sigma_t_relerr_mean": 0.1266366816535371,
+      "sigma_t_relerr_rms": 0.3186889315415092,
+      "n_plausible_mean": 9.0
+    },
+    {
+      "sigma_t_true": 7.5,
+      "optical_depth": 7.5,
+      "michelson_contrast": 0.05381655935440736,
+      "contrast_over_noise": 7.227802320732204,
+      "sigma_t_relerr_mean": -0.07748538608116762,
+      "sigma_t_relerr_rms": 0.1220428703038887,
+      "n_plausible_mean": 6.0
+    }
+  ],
+  "provenance": {
+    "mitsuba_version": "3.9.1",
+    "variant": "llvm_ad_rgb",
+    "dictionary_setup": {
+      "thickness_mm": 1.0,
+      "half_width_mm": 3.0,
+      "width_px": 128,
+      "height_px": 8,
+      "spp": 1024,
+      "max_depth": 512,
+      "r_dark": 0.05,
+      "r_bright": 0.9
+    },
+    "measurement_setup": {
+      "thickness_mm": 1.0,
+      "half_width_mm": 3.0,
+      "width_px": 128,
+      "height_px": 8,
+      "spp": 256,
+      "max_depth": 512,
+      "r_dark": 0.05,
+      "r_bright": 0.9
+    },
+    "grid": {
+      "sigma_t_min": 0.2,
+      "sigma_t_max": 8.0,
+      "n_sigma_t": 24,
+      "albedo_min": 0.5,
+      "albedo_max": 0.98,
+      "n_albedo": 9
+    }
+  }
+}
